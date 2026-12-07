@@ -281,14 +281,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <h1 id="tree-title">给你一棵<span>专属圣诞树</span></h1>
 <p class="intro">写下你的名字，让星光为你长成一棵树。</p>
 <div class="tree-form">
-<form id="tree-form" autocomplete="off">
+<form id="tree-form" autocomplete="off" onsubmit="return false">
 <label class="field-label" for="friend">你的名字</label><div class="inputbox"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><input id="friend" name="friend" required maxlength="80" placeholder="怎么称呼你？" autocomplete="off" enterkeyhint="go"></div>
 <button type="submit" class="primary" id="grow"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg><span>点亮我的圣诞树</span></button>
 </form>
 <p class="recognition" id="recognition" hidden>✦ 小煜，树顶的星星认出你了。</p><div id="personal-step"></div>
 <div id="tree-palette" role="group" aria-label="树灯配色" hidden><button type="button" data-theme="seeded" aria-pressed="true" style="--swatch:#b7abbe">原色</button><button type="button" data-theme="champagne" aria-pressed="false" style="--swatch:#e9c58a">香槟金</button><button type="button" data-theme="rose" aria-pressed="false" style="--swatch:#cea0ae">豆沙粉</button><button type="button" data-theme="ice" aria-pressed="false" style="--swatch:#a1cadc">冰蓝</button></div><p id="tree-hint" class="hint" role="status"></p>
 </div></div>
-<template id="invitation"><form id="code-form" autocomplete="off"><div class="personal-heading"><label class="field-label" for="code"><span class="person-name"></span>的专属暗号</label><button type="button" class="quiet-action change-name">换个名字</button></div>
+<template id="invitation"><form id="code-form" autocomplete="off" onsubmit="return false"><div class="personal-heading"><label class="field-label" for="code"><span class="person-name"></span>的专属暗号</label><button type="button" class="quiet-action change-name">换个名字</button></div>
 <div class="inputbox"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg><input id="code" type="password" required placeholder="输入我们约好的暗号" enterkeyhint="go" autocomplete="off"></div>
 <button type="submit" class="primary"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>打开我的回忆</span></button>
 <button type="button" class="quiet-action wish-only">先收下圣诞祝福</button></form></template>
